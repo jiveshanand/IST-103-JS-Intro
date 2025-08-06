@@ -1,1 +1,1 @@
-console.log("here we go");
+alert("Hello, World!");
